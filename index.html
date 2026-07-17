@@ -39,7 +39,10 @@
       color: #fff; background: #4b5563; border-radius: 2px; font-size: 31px; font-weight: 600;
       letter-spacing: -.06em;
     }
-    .profile-photo { display: block; width: 112px; aspect-ratio: 1; margin-bottom: 21px; object-fit: cover; object-position: center 16%; }
+    .profile-photo {
+      display: block; width: 112px; aspect-ratio: 3 / 4; margin-bottom: 21px;
+      background: #f7f7f7; object-fit: contain;
+    }
     .eyebrow, .section-label, .meta, .tag { font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
     .eyebrow { color: var(--muted); font-weight: 600; margin: 0 0 6px; }
     h1 {
@@ -80,10 +83,8 @@
       background: transparent; border: 0; border-bottom: 0; padding: 0 0 19px; margin-bottom: 19px;
     }
     .paper-with-media { display: grid; grid-template-columns: minmax(0, 1fr) 185px; gap: 22px; align-items: start; }
-    .paper-media, .project-media {
-      display: block; width: 100%; aspect-ratio: 4 / 3; padding: 4px; border: 1px solid var(--line);
-      background: #fafafa; object-fit: contain;
-    }
+    .paper-media, .project-media { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
+    .project-media { padding: 4px; border: 1px solid var(--line); background: #fafafa; }
     .paper:hover { transform: none; box-shadow: none; }
     .paper h3 { font-size: 16px; font-weight: 600; letter-spacing: 0; }
     .paper .subline { margin: 6px 0 8px; }
@@ -164,6 +165,12 @@
               <div class="meta">09/2024 – Present<br>Shanghai, China</div>
             </div>
             <p>Research Lab: ALEX Research Lab, advised by Prof. Yixin Cao.</p>
+          </article>
+          <article class="entry">
+            <div class="entry-head">
+              <div><h3>University of Vienna</h3><p class="subline">Exchange Program | Computer Science and Technology</p></div>
+              <div class="meta">01/2026 – 06/2026<br>Vienna, Austria</div>
+            </div>
           </article>
           <article class="entry">
             <div class="entry-head">
