@@ -18,76 +18,76 @@
     html { scroll-behavior: smooth; }
     body {
       margin: 0; color: var(--text); background: var(--page);
-      font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.65;
+      font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.55;
     }
     a { color: var(--blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
     a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
-    .shell { max-width: 980px; margin: auto; padding: 0 32px; }
+    .shell { max-width: 1060px; margin: auto; padding: 0 32px; }
     .topline {
       display: flex; justify-content: space-between; align-items: center; padding: 17px 0;
       border-bottom: 1px solid var(--line); color: var(--muted); font-size: 12px;
     }
     .availability { color: var(--muted); }
     .availability::before { content: ""; }
-    .hero { padding: 52px 0 38px; display: grid; grid-template-columns: 1fr auto; gap: 42px; }
+    .hero { padding: 34px 0 26px; display: grid; grid-template-columns: 1fr auto; gap: 34px; }
     .eyebrow, .section-label, .meta, .tag { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
     .eyebrow { color: var(--blue); font-weight: 700; margin: 0 0 9px; }
     h1 {
       color: var(--text); font-size: 42px; font-weight: 700; letter-spacing: -.03em; line-height: 1.1; margin: 0;
     }
     h1 em { color: inherit; font-style: normal; }
-    .intro { max-width: 585px; margin: 18px 0 0; color: var(--muted); font-size: 16px; }
+    .intro { max-width: 650px; margin: 12px 0 0; color: var(--muted); font-size: 16px; }
     .contact { align-self: center; min-width: 230px; padding-left: 24px; border-left: 3px solid var(--blue); }
     .contact p { margin: 6px 0 0; color: var(--muted); }
     .contact a { font-size: 14px; font-weight: 600; }
     .anchor-nav {
-      display: flex; gap: 26px; padding: 13px 0; overflow: auto; border-block: 1px solid var(--line);
+      display: flex; gap: 26px; padding: 11px 0; overflow: auto; border-block: 1px solid var(--line);
       font-size: 13px; font-weight: 600;
     }
     .anchor-nav a { text-decoration: none; white-space: nowrap; }
-    main { padding: 48px 0 24px; }
-    section { margin-bottom: 54px; scroll-margin-top: 24px; }
-    .section-label { color: var(--blue); font-weight: 700; padding-bottom: 10px; border-bottom: 2px solid var(--blue); margin-bottom: 25px; }
+    main { padding: 32px 0 18px; }
+    section { margin-bottom: 36px; scroll-margin-top: 24px; }
+    .section-label { color: var(--blue); font-weight: 700; padding-bottom: 8px; border-bottom: 2px solid var(--blue); margin-bottom: 16px; }
     .section-label::before { content: ""; }
-    .entry { padding: 0 0 25px; margin: 0 0 25px; border-bottom: 1px solid var(--line); }
+    .entry { padding: 0 0 17px; margin: 0 0 17px; border-bottom: 1px solid var(--line); }
     .entry:last-child { margin-bottom: 0; }
-    .entry-head { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: start; margin-bottom: 14px; }
+    .entry-head { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: start; margin-bottom: 8px; }
     h2, h3, p { margin-top: 0; }
     h2 { font-size: 28px; margin-bottom: 20px; }
     h3 { font-size: 17px; line-height: 1.35; margin-bottom: 4px; }
     .meta { color: var(--muted); text-align: right; white-space: nowrap; }
-    .subline { color: var(--muted); font-size: 14px; margin-bottom: 13px; }
+    .subline { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
     ul { padding-left: 19px; margin: 0; }
-    li { padding-left: 2px; margin: 5px 0; color: var(--text); }
+    li { padding-left: 2px; margin: 3px 0; color: var(--text); }
     li::before { content: none; }
     .paper-list { display: grid; gap: 0; }
     .paper {
-      background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 0 0 25px; margin-bottom: 25px;
+      background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 0 0 17px; margin-bottom: 17px;
     }
     .paper:hover { transform: none; box-shadow: none; }
     .paper h3 { font-size: 18px; font-weight: 700; letter-spacing: 0; }
-    .paper .subline { margin: 7px 0 13px; }
-    .paper ul { margin-bottom: 14px; }
-    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
-    .project { border-top: 1px solid var(--line); padding: 20px 0 0; }
+    .paper .subline { margin: 6px 0 8px; }
+    .paper ul { margin-bottom: 10px; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .project { border-top: 1px solid var(--line); padding: 14px 0 0; }
     .project h3 { font-size: 17px; }
-    .project p { color: var(--muted); margin-bottom: 13px; }
+    .project p { color: var(--muted); margin-bottom: 9px; }
     .arrow-link { font-size: 13px; font-weight: 600; color: var(--blue); }
     .arrow-link::after { content: " →"; }
-    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 24px 0; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 18px 0; }
     footer .shell { display: flex; justify-content: space-between; gap: 20px; font-size: 12px; }
     @media (max-width: 720px) {
       .shell { padding: 0 21px; }
       .topline span:last-child { display: none; }
-      .hero { grid-template-columns: 1fr; padding: 38px 0 30px; gap: 28px; }
+      .hero { grid-template-columns: 1fr; padding: 28px 0 22px; gap: 20px; }
       h1 { font-size: 36px; }
       .contact { padding-left: 16px; }
-      main { padding-top: 38px; }
-      section { margin-bottom: 45px; }
+      main { padding-top: 28px; }
+      section { margin-bottom: 32px; }
       .entry-head { grid-template-columns: 1fr; gap: 4px; }
       .meta { text-align: left; padding-top: 0; white-space: normal; }
-      .project-grid { grid-template-columns: 1fr; gap: 22px; }
+      .project-grid { grid-template-columns: 1fr; gap: 16px; }
       footer .shell { display: block; }
       footer span { display: block; margin-bottom: 8px; }
     }
