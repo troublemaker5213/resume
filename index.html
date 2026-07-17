@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ruiqi Zhang — Computer Science researcher and engineer.">
+  <title>Ruiqi Zhang · Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #16221e;
+      --muted: #607069;
+      --paper: #f6f5ef;
+      --card: #fffefa;
+      --line: #d8ded5;
+      --accent: #d85032;
+      --forest: #146448;
+      --cream: #e9e7d8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Manrope", Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .shell { max-width: 1180px; margin: auto; padding: 0 36px; }
+    .topline {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid var(--line); padding: 20px 0;
+      font: 500 11px/1 "DM Mono", monospace; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .availability { color: var(--forest); display: flex; gap: 8px; align-items: center; }
+    .availability::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--forest); }
+    .hero { padding: 84px 0 72px; display: grid; grid-template-columns: 1.5fr .75fr; gap: 44px; }
+    .eyebrow, .section-label, .meta, .tag {
+      font: 500 11px/1.25 "DM Mono", monospace; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .eyebrow { color: var(--accent); margin: 0 0 18px; }
+    h1 {
+      font-family: "Instrument Serif", Georgia, serif; font-size: clamp(70px, 10vw, 130px);
+      font-weight: 400; letter-spacing: -.07em; line-height: .78; margin: 0;
+    }
+    h1 em { display: block; color: var(--forest); }
+    .intro { max-width: 460px; margin: 38px 0 0; color: var(--muted); font-size: 17px; }
+    .contact { align-self: end; padding: 26px 0 6px; border-top: 2px solid var(--ink); }
+    .contact p { margin: 0 0 16px; }
+    .contact a { font-size: 16px; font-weight: 700; }
+    .anchor-nav {
+      display: flex; gap: 22px; padding: 15px 0; overflow: auto;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      font: 500 11px/1 "DM Mono", monospace; letter-spacing: .06em; text-transform: uppercase;
+    }
+    .anchor-nav a { text-decoration: none; white-space: nowrap; }
+    main { padding: 84px 0 56px; }
+    section { display: grid; grid-template-columns: 190px 1fr; gap: 44px; margin-bottom: 92px; scroll-margin-top: 24px; }
+    .section-label { color: var(--forest); padding-top: 7px; }
+    .section-label::before { content: "0" counter(section); counter-increment: section; margin-right: 8px; color: var(--accent); }
+    main { counter-reset: section; }
+    .entry { padding: 0 0 38px; margin: 0 0 38px; border-bottom: 1px solid var(--line); }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-head { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: start; margin-bottom: 14px; }
+    h2, h3, p { margin-top: 0; }
+    h2 { font: 400 44px/1 "Instrument Serif", Georgia, serif; letter-spacing: -.04em; margin-bottom: 22px; }
+    h3 { font-size: 20px; line-height: 1.25; letter-spacing: -.03em; margin-bottom: 4px; }
+    .meta { color: var(--muted); text-align: right; padding-top: 5px; white-space: nowrap; }
+    .subline { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
+    ul { padding: 0; margin: 0; list-style: none; }
+    li { position: relative; padding-left: 20px; margin: 7px 0; color: #37443e; }
+    li::before { content: "—"; position: absolute; left: 0; color: var(--accent); }
+    .paper-list { display: grid; gap: 20px; }
+    .paper {
+      background: var(--card); border: 1px solid var(--line); padding: 28px 30px;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .paper:hover { transform: translateY(-3px); box-shadow: 6px 7px 0 var(--cream); }
+    .paper h3 { font-family: "Instrument Serif", Georgia, serif; font-size: 27px; font-weight: 400; letter-spacing: -.025em; }
+    .paper .subline { margin: 10px 0 18px; }
+    .paper ul { margin-bottom: 20px; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .project { border-top: 2px solid var(--ink); padding: 20px 0 0; }
+    .project h3 { font-size: 21px; }
+    .project p { color: var(--muted); margin-bottom: 16px; }
+    .arrow-link { font: 500 11px/1 "DM Mono", monospace; letter-spacing: .04em; text-transform: uppercase; color: var(--forest); }
+    .arrow-link::after { content: " ↗"; }
+    footer { background: var(--ink); color: #eef0e8; padding: 34px 0; }
+    footer .shell { display: flex; justify-content: space-between; gap: 20px; font: 400 11px/1.4 "DM Mono", monospace; letter-spacing: .04em; text-transform: uppercase; }
+    @media (max-width: 720px) {
+      .shell { padding: 0 21px; }
+      .topline span:last-child { display: none; }
+      .hero { grid-template-columns: 1fr; padding: 60px 0 52px; gap: 42px; }
+      h1 { font-size: clamp(64px, 20vw, 102px); }
+      .contact { max-width: 380px; }
+      main { padding-top: 58px; }
+      section { display: block; margin-bottom: 66px; }
+      .section-label { margin-bottom: 28px; }
+      .entry-head { grid-template-columns: 1fr; gap: 4px; }
+      .meta { text-align: left; padding-top: 0; white-space: normal; }
+      .project-grid { grid-template-columns: 1fr; gap: 30px; }
+      footer .shell { display: block; }
+      footer span { display: block; margin-bottom: 8px; }
+    }
+    @media print {
+      body { background: white; font-size: 11px; }
+      .topline, .anchor-nav, footer { display: none; }
+      .hero { padding: 32px 0; }
+      section { margin-bottom: 36px; }
+      .paper { padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="topline">
+        <span>Ruiqi Zhang / Resume</span>
+        <span class="availability">M.S. Candidate · Computer Science</span>
+      </div>
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Researcher &amp; Engineer</p>
+          <h1>Ruiqi<em>Zhang.</em></h1>
+          <p class="intro">I work at the intersection of large language models, cultural intelligence, and trustworthy machine learning.</p>
+        </div>
+        <aside class="contact" aria-label="Contact information">
+          <p class="eyebrow">Contact</p>
+          <a href="mailto:ppz482027@gmail.com">ppz482027@gmail.com</a>
+          <p>China · Open to research collaborations</p>
+        </aside>
+      </div>
+      <nav class="anchor-nav" aria-label="Page sections">
+        <a href="#education">Education</a>
+        <a href="#papers">Papers</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="education">
+        <div class="section-label">Education</div>
+        <div>
+          <article class="entry">
+            <div class="entry-head">
+              <div><h3>Fudan University</h3><p class="subline">M.S. in Computer Science</p></div>
+              <div class="meta">09/2024 – Present<br>Shanghai, China</div>
+            </div>
+            <p>Research Lab: ALEX Research Lab, advised by Prof. Yixin Cao.</p>
+          </article>
+          <article class="entry">
+            <div class="entry-head">
+              <div><h3>Hangzhou Dianzi University</h3><p class="subline">B.E. in Cyberspace Security</p></div>
+              <div class="meta">09/2020 – 06/2024<br>Hangzhou, China</div>
+            </div>
+            <p>Focus: Visual Media Digital Forensics and Cryptographic Security.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="papers">
+        <div class="section-label">Selected Papers</div>
+        <div class="paper-list">
+          <article class="paper">
+            <h3>Long or short CoT? Investigating Instance-level Switch of Large Reasoning Models</h3>
+            <p class="subline">Ruiqi Zhang, Changyi Xiao, Yixin Cao · Under Review at TACL</p>
+            <ul>
+              <li>Systematically analyzed the trade-offs between long and short CoT to optimize reasoning efficiency.</li>
+              <li>Designed a framework for dynamic strategy selection based on instance features and compute budgets.</li>
+              <li>Achieved a 50% average reduction in token usage with a ~1% accuracy boost.</li>
+            </ul>
+            <a class="arrow-link" href="https://github.com/ALEX-nlp/SwitchCoT" target="_blank" rel="noreferrer">View project</a>
+          </article>
+          <article class="paper">
+            <h3>Beyond Literal Translation: Evaluating Cultural Effectiveness in Social Media UGC</h3>
+            <p class="subline">Ruiqi Zhang*, Linjuan Wu*, Xinze Lyu, Ye Guo, et al. · Under Review at ICML</p>
+            <ul>
+              <li>Constructed CULTURE-MT, a Chinese-to-English benchmark for UGC translation.</li>
+              <li>Proposed a Cultural Effectiveness metric for cultural resonance beyond traditional automatic metrics.</li>
+              <li>Released fine-tuned Qwen3-8B/32B models as strong baselines.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="section-label">Experience</div>
+        <div>
+          <article class="entry">
+            <div class="entry-head">
+              <div><h3>Xiaohongshu (RED)</h3><p class="subline">Internationalization Algorithm Intern</p></div>
+              <div class="meta">09/2025 – 01/2026<br>China</div>
+            </div>
+            <ul>
+              <li>Developed LLM-based solutions for domain-specific social-media translation tasks.</li>
+              <li>Built an automated Judger aligned with human metrics, achieving 78% accuracy in quality assessment.</li>
+              <li>Refined translation models through a full-cycle pipeline: data curation with the Judger, then SFT, DPO, and GRPO.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-label">Projects</div>
+        <div class="project-grid">
+          <article class="project">
+            <h3>See-True</h3>
+            <p>Dual-stream video tampering detection system based on ConvNeXt. Achieved an F1 score of 0.78 and an IoU of 0.66.</p>
+            <a class="arrow-link" href="https://github.com/troublemaker5213/see-true" target="_blank" rel="noreferrer">GitHub</a>
+          </article>
+          <article class="project">
+            <h3>CAT3</h3>
+            <p>Automated security evaluation platform for SPN, Feistel, and other ciphers using advanced STP solvers for differential and linear cryptanalysis.</p>
+            <a class="arrow-link" href="https://github.com/troublemaker5213/STPer" target="_blank" rel="noreferrer">GitHub</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <div class="shell">
+      <span>© <span id="year"></span> Ruiqi Zhang</span>
+      <span>Built for the web · Last updated July 2026</span>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
