@@ -82,7 +82,7 @@
     .paper {
       background: transparent; border: 0; border-bottom: 0; padding: 0 0 19px; margin-bottom: 19px;
     }
-    .paper-with-media { display: grid; grid-template-columns: minmax(0, 1fr) 245px; gap: 24px; align-items: start; }
+    .paper-with-media { display: grid; grid-template-columns: minmax(0, 1fr) 185px; gap: 22px; align-items: start; }
     .paper-media, .project-media { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
     .paper:hover { transform: none; box-shadow: none; }
     .paper h3 { font-size: 16px; font-weight: 600; letter-spacing: 0; }
@@ -90,7 +90,7 @@
     .paper ul { margin-bottom: 10px; }
     .project-grid { display: grid; grid-template-columns: 1fr; gap: 19px; }
     .project { border-top: 0; padding: 0; }
-    .project-with-media { display: grid; grid-template-columns: minmax(0, 1fr) 245px; gap: 24px; align-items: start; }
+    .project-with-media { display: grid; grid-template-columns: minmax(0, 1fr) 185px; gap: 22px; align-items: start; }
     .project h3 { font-size: 17px; }
     .project p { color: var(--muted); margin-bottom: 9px; }
     .arrow-link { font-size: 13px; font-weight: 500; color: var(--blue); }
@@ -111,7 +111,7 @@
       section { margin-bottom: 34px; }
       .entry-head { grid-template-columns: 1fr; gap: 4px; }
       .paper-with-media, .project-with-media { grid-template-columns: 1fr; gap: 12px; }
-      .paper-media, .project-media { width: 100%; }
+      .paper-media, .project-media { width: min(100%, 320px); }
       .meta { text-align: left; padding-top: 0; white-space: normal; }
       footer .shell { padding: 0 21px; }
       footer span { display: block; margin-bottom: 8px; }
